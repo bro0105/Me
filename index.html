@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bro | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Syncopate:wght@400;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="Theme.css">
+ <link rel="icon" type="image/x-icon" href="/images/icon2.png">
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="logo">&lt;/&gt;</div>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu">&#9776;</button>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" data-word="DEVELOPER">
+    <svg class="bird" viewBox="0 0 40 20" aria-hidden="true"><path d="M0 4Q11 0 18 9L22 7L24 10Q30 0 40 3Q30 6 25 14L20 17L16 13Q10 5 0 4Z"/></svg>
+    <svg class="bird" viewBox="0 0 40 20" aria-hidden="true"><path d="M0 4Q11 0 18 9L22 7L24 10Q30 0 40 3Q30 6 25 14L20 17L16 13Q10 5 0 4Z"/></svg>
+    <svg class="bird" viewBox="0 0 40 20" aria-hidden="true"><path d="M0 4Q11 0 18 9L22 7L24 10Q30 0 40 3Q30 6 25 14L20 17L16 13Q10 5 0 4Z"/></svg>
+    <div class="warrior" aria-hidden="true">
+      <svg viewBox="0 0 300 400">
+        <g class="breath">
+          <path d="M104 62L232 232" stroke="#9aa7b5" stroke-width="5" stroke-linecap="round"/>
+          <path class="scarf" d="M160 118C200 100 225 135 292 112C262 140 275 150 240 150C205 150 190 130 158 134Z" fill="#8f1d2c"/>
+          <path class="cloak" d="M150 110C105 118 90 170 74 250L40 390L82 372L98 400L130 370L152 400L178 372L212 398L224 370L264 388L228 240C212 165 196 118 150 110Z" fill="#090c12" stroke="#3b4a5c" stroke-width="2"/>
+          <path d="M150 38C112 46 104 92 112 130Q150 148 190 130C198 90 188 48 150 38Z" fill="#121824" stroke="#3b4a5c" stroke-width="2"/>
+          <path d="M150 62C128 68 124 96 130 116Q150 126 172 116C178 94 172 68 150 62Z" fill="#000"/>
+          <path class="eyes" d="M135 92L147 95M155 95L167 92" stroke="#ff4d5e" stroke-width="3" stroke-linecap="round"/>
+          <path d="M92 48L110 68M98 72L118 52" stroke="#d8dee6" stroke-width="7" stroke-linecap="round"/>
+          <path d="M108 208Q150 224 196 206L200 226Q150 246 104 228Z" fill="#8f1d2c"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="content">
+      <div class="text">
+        <h1>Hey, Bro here.<br>Web Developer.</h1>
+        <p style="margin-top:20px;max-width:520px">Building clean, responsive websites with HTML, CSS, JavaScript, React, PHP and MySQL. Take a look at my projects, and let's build something great together.</p>
+        <a href="#projects" class="btn fill">View Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" data-word="ABOUT">
+    <div class="content">
+      <div class="text">
+        <h2>About Me</h2>
+        <p class="sub">Web developer, always learning</p>
+        <p>Web development student at OFPPT, specialized in Full Stack Web Development. Passionate about building clean, responsive websites that are simple to use.</p>
+        <p>Currently working with HTML, CSS, JavaScript and React, and learning something new with every project. Looking for a first internship and first clients to grow with.</p>
+      </div>
+      <img class="avatar" src="images/photo.jpg" alt="Profile photo"
+           onerror="var e=['png','jpeg','webp'];var i=+(this.dataset.i||0);if(i<e.length){this.dataset.i=i+1;this.src='images/photo.'+e[i];}">
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" data-word="SKILLS">
+    <h2>My Skills</h2>
+
+    <div class="skill-row">
+      <div class="text">
+        <h3>Front End</h3>
+        <p>Building clean, responsive interfaces with HTML, CSS, JavaScript and React. Focus on layouts that look good on every screen and stay easy to use.</p>
+      </div>
+      <div class="logos">
+        <img data-name="html" data-cdn="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+        <img data-name="react" data-cdn="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+      </div>
+    </div>
+
+    <div class="skill-row">
+      <div class="text">
+        <h3>Back End</h3>
+        <p>Building dynamic websites with PHP and MySQL: handling forms, connecting to a database, and managing data in an organized way.</p>
+      </div>
+      <div class="logos">
+        <img data-name="mysql" data-cdn="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+        <img data-name="php" data-cdn="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" data-word="PROJECTS">
+    <div class="projects-wrap">
+      <h2>My Projects</h2>
+      <p class="sub">Things I have built</p>
+      <div class="grid">
+        <div class="card">
+          <h3>E-commerce Website</h3>
+          <p>Responsive online store with a product list and a clean layout that works on phone and desktop.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="https://bro0105.github.io/Shop/" target="_blank">Live Demo</a><a href="https://github.com/bro0105/Shop/settings/pages" target="_blank">Code</a>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" data-word="CONTACT">
+    <div class="content">
+      <div class="text contact-info">
+        <h2>Contact Me</h2>
+        <p class="sub">Let's work together</p>
+        <p>Looking for an internship, or need a website for your business?<br>
+           Tell me about your project, your idea, and what you need.<br>
+           I will get back to you with a clear plan.<br>
+           Send me a message, and let's build something great together.</p>
+        <p>Email: <a href="mailto:your@email.com">your@email.com</a><br>
+           GitHub: <a href="https://github.com/yourname" target="_blank">github.com/yourname</a><br>
+           LinkedIn: <a href="https://linkedin.com/in/yourname" target="_blank">linkedin.com/in/yourname</a></p>
+        <a href="mailto:your@email.com" class="btn fill">Send Message</a>
+      </div>
+      <div class="icons">
+        <a class="tg" href="https://t.me/bro_codex" target="_blank"><img src="https://cdn.simpleicons.org/telegram/ffffff" alt="Telegram"></a>
+        <a class="xx" href="https://x.com/day_anime_x404" target="_blank"><img src="https://cdn.simpleicons.org/x/ffffff" alt="X"></a>
+        <a class="dc" href="https://discord.gg/AZpwptYVB" target="_blank"><img src="https://cdn.simpleicons.org/discord/ffffff" alt="Discord"></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Bro. All rights reserved.</footer>
+
+  <script>
+    // Logos: try your files in images/ first (png, jpg, jpeg, webp), then the internet
+    document.querySelectorAll(".logos img").forEach(function (img) {
+      var list = ["png", "jpg", "jpeg", "webp"].map(function (e) {
+        return "images/" + img.dataset.name + "." + e;
+      });
+      list.push(img.dataset.cdn);
+      var i = 0;
+      img.onerror = function () {
+        i++;
+        if (i < list.length) { img.src = list[i]; } else { img.onerror = null; }
+      };
+      img.src = list[0];
+    });
+
+    var nav = document.getElementById("nav");
+    document.getElementById("menu-btn").addEventListener("click", function () {
+      nav.classList.toggle("open");
+    });
+    nav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () { nav.classList.remove("open"); });
+    });
+
+    // Your own character: put a transparent PNG at images/hero.png and it replaces the drawing
+    var warrior = document.querySelector(".warrior");
+    var own = new Image();
+    own.onload = function () {
+      own.alt = "";
+      own.className = "breath";
+      own.style.cssText = "width:100%;height:100%;object-fit:contain;object-position:bottom";
+      warrior.replaceChildren(own);
+    };
+    own.src = "images/hero.png";
+
+    // The character follows the mouse a little
+    document.getElementById("home").addEventListener("mousemove", function (e) {
+      var art = warrior.firstElementChild;
+      if (art.tagName.toLowerCase() === "svg") {
+        art.style.transform = "translateX(" + (e.clientX / window.innerWidth - 0.5) * 24 + "px)";
+      }
+    });
+  </script>
+
+</body>
+</html>
