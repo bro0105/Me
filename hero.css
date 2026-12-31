@@ -1,0 +1,42 @@
+/* Animated hero: only affects the first section */
+#home { overflow: hidden; }
+#home::before {
+  content: ""; position: absolute; inset: 0;
+  background: rgba(255,255,255,.14);
+  clip-path: polygon(88% 0, 100% 0, 100% 8%, 12% 100%, 0 100%, 0 86%);
+  animation: slash 1.2s ease both;
+}
+@keyframes slash { from { opacity: 0; transform: translateX(-60px); } }
+
+#home .content { z-index: 2; }
+#home .text > * { animation: rise .9s ease both; }
+#home .text p { animation-delay: .25s; }
+#home .text .btn { animation-delay: .5s; }
+@keyframes rise { from { opacity: 0; translate: 0 30px; } }
+
+.warrior { position: absolute; right: 8%; bottom: 0; height: 82%; aspect-ratio: 3 / 4; z-index: 1; pointer-events: none; }
+.warrior svg { width: 100%; height: 100%; overflow: visible; transition: transform .2s ease-out; }
+.breath { animation: breath 4s ease-in-out infinite; transform-origin: 50% 100%; }
+.cloak  { animation: sway 5s ease-in-out infinite; transform-origin: 150px 150px; }
+.scarf  { animation: wave 2.4s ease-in-out infinite alternate; transform-origin: 160px 122px; }
+.eyes   { animation: glow 3s ease-in-out infinite; }
+@keyframes breath { 50% { transform: scale(1.015, 1.025); } }
+@keyframes sway   { 50% { transform: skewX(2deg); } }
+@keyframes wave   { from { transform: rotate(-7deg); } to { transform: rotate(9deg) scaleX(1.08); } }
+@keyframes glow   { 50% { opacity: .25; } }
+
+.bird { position: absolute; left: -60px; width: 44px; fill: #05070a; animation: fly 14s linear infinite; z-index: 1; }
+.bird path { animation: flap .5s ease-in-out infinite alternate; transform-origin: center; }
+.bird:nth-of-type(1) { top: 24%; }
+.bird:nth-of-type(2) { top: 36%; width: 30px; animation-delay: -5s; animation-duration: 18s; }
+.bird:nth-of-type(3) { top: 16%; width: 24px; animation-delay: -10s; animation-duration: 21s; }
+@keyframes fly  { to { translate: calc(100vw + 120px) -90px; } }
+@keyframes flap { to { transform: scaleY(-.5); } }
+
+@media (max-width: 800px) {
+  .warrior { right: 50%; translate: 50% 0; height: 62%; opacity: .3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #home::before, #home .text > *, .warrior *, .bird, .bird path { animation: none; }
+  .bird { display: none; }
+}
